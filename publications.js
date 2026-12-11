@@ -329,21 +329,22 @@ window.PUBLICATIONS = [
     ]
   },
   {
-    "title": "PennPRS: a centralized cloud computing platform for efficient polygenic risk score training in precision medicine",
+    "title": "PennPRS: a centralized cloud computing platform for efficient polygenic risk score training",
     "authors": "Jin Jin, …, Bingxin Zhao",
-    "venue": "Nature Methods (accepted)",
+    "venue": "Nature Methods",
     "year": 2026,
     "topic": [
       "AI for Science and Research Platforms",
       "Statistical Methods and Theory"
     ],
     "highlights": [
+      "Covered by <a href=\"https://www.penn-ngc.org/pennprs-a-web-tool-for-polygenic-risk-scores-with-summarized-genetic-data/\">Penn Neurodegeneration Genomics Center</a>.",
       "2025 ASHG Reviewers’ Choice Award (top 10%)."
     ],
     "links": [
       {
-        "label": "Preprint",
-        "url": "https://doi.org/10.1101/2025.02.07.25321875"
+        "label": "Paper",
+        "url": "https://doi.org/10.1038/s41592-026-03330-4"
       },
       {
         "label": "Website",
