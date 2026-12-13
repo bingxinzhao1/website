@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Bingxin Zhao</title>
+  <!-- Old addresses (for example from the former Google Site, such as /home or /research)
+       are sent to the matching part of the homepage. Anything else goes to the homepage. -->
+  <script>
+    (function () {
+      var path = location.pathname.toLowerCase();
+      var target = '/';
+      if (/research|publication|paper/.test(path)) target = '/#research';
+      else if (/platform|software|tool|data/.test(path)) target = '/#platforms';
+      else if (/group|people|team|student|member/.test(path)) target = '/#group';
+      else if (/news/.test(path)) target = '/#news';
+      else if (/cv/.test(path)) target = '/cv.pdf';
+      location.replace(target);
+    })();
+  </script>
+  <meta http-equiv="refresh" content="0; url=/">
+</head>
+<body>
+  <p>This page has moved. Go to <a href="/">www.bingxinzhao.com</a>.</p>
+</body>
+</html>

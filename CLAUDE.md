@@ -51,4 +51,6 @@ GitHub Pages / DNS steps.
 - `cv.pdf` is the public CV (no grant amounts). Replace it with a file of the same name to
   update; never commit the full internal CV.
 - Google Analytics tag (G-VGGC3K9481) is in the `<head>` of index.html. Keep it.
+- `404.html` redirects unknown/old paths (e.g., /home, /research) to the homepage or its
+  matching section. Keep it.
 - `CNAME` holds www.bingxinzhao.com, the custom domain for GitHub Pages. Do not remove it.

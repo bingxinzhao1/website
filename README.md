@@ -15,6 +15,7 @@ A static, single-page site. No build step: open `index.html` in a browser to pre
 | `cv.pdf` | The file behind both CV links |
 | `robots.txt`, `sitemap.xml` | Tell search engines what to index; update `lastmod` in the sitemap after big changes |
 | `CNAME` | The custom domain, www.bingxinzhao.com |
+| `404.html` | Sends any unknown or old address (such as /home from the old Google Site) to the homepage or the matching section |
 
 ## Common edits
 
